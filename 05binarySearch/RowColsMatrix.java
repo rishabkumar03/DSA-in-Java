@@ -3,12 +3,10 @@ import java.util.Arrays;
 public class RowColsMatrix {
     public static void main(String[] args) {
         int[][] arr = {
-            {1, 2, 3},
-            {5, 23, 54}, 
-            {64, 66, 72}
+            {1, 2, 3}
         };
         
-        System.out.println(Arrays.toString(search(arr, 66)));
+        System.out.println(Arrays.toString(search(arr, 3)));
     }
 
     static int[] search(int[][] matrix, int target) {
